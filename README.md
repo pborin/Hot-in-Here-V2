@@ -4,6 +4,12 @@
 
 [Try it locally](#try-it-locally) · [Python and Jupyter instructions](GUIDE.md) · [Data and methods](SOURCES.md) · [My 2024 project](https://github.com/pborin/USA_Temperature)
 
+![Preview of the V2 state selector with all 50 state abbreviations and insets for Alaska and Hawaii](data/selector.svg)
+
+*This preview shows the same [Natural Earth map](data/selector.svg) used in the app. Open [index.html](index.html) locally to click a state or its abbreviation.*
+
+[Browser code](index.html) · [Python script](Final_Project.py) · [Jupyter notebook](Hot_in_Here_Climate.ipynb) · [Map data and reuse terms](https://www.naturalearthdata.com/about/terms-of-use/)
+
 ## The project I wanted to finish
 
 In 2024, I built Hot in Here for my Computer Science I class at Augustana University. I collected and cleaned public temperature data and wrote Python code to compare years. My favorite part was figuring out how a click on a picture of the United States could tell Python which state someone wanted to explore.
@@ -14,8 +20,8 @@ I decided to revisit [the original project](https://github.com/pborin/USA_Temper
 
 ## Try it locally
 
-1. Download the repository using **Code → Download ZIP** and extract it.
-2. Open **index.html** in your browser. You can also share that file on its own.
+1. Open [index.html](index.html) on GitHub and choose **Download raw file**. This single file includes the map, temperature data and JavaScript.
+2. Open the downloaded HTML file in a browser. The interactive state selector uses the shape of each state, so you can click anywhere inside it.
 3. Click **South Dakota**, enter **2001** and **2023**, and choose **Compare temperatures**.
 
 In that example, the lowest monthly average low rose **8.4°F**, while the highest monthly average high fell **3.1°F**. Having both series on one vertical scale made it hard for me to see how differently they moved.
