@@ -37,11 +37,15 @@ Each year contributes two values from twelve months of statewide data. These are
 
 ## What I learned from coding with AI
 
-At one point I had a graph that worked, but it kept showing Minnesota. The state selector and the questions about years were missing. Those were two of the reasons I wrote the project in the first place.
+What surprised me most about working with ChatGPT was how much I relied on what I had learned **before I started using AI**. I don’t think ChatGPT would have built this version on its own. Some of the most important parts of the project were things I knew to look for because I had struggled with them back in CS I.
 
-I went back to my old functions and screenshots to explain the interaction I wanted. ChatGPT helped me trace errors, rewrite parts of the Python code, build the browser version and test the results. I kept coming back to concrete questions. Did clicking a state actually change the calculation? Could I fix a mistyped year without starting over? Would a classmate be able to open it?
+At one point, the code ran and gave me a perfectly good graph of Minnesota. The problem was that I had never picked Minnesota.
 
-That experience changed how I think about debugging with AI. I got the most out of it when I could describe what success looked like and give it a case where the code fell short.
+I remembered writing the functions that took a mouse click, matched it to a state and passed that state to the plotting function. That gave me a place to start. I pulled up my old code and screenshots and showed ChatGPT where the program was supposed to wait for a click. I also explained how the loop should give someone another chance to enter a valid year. Then I could run it again, pick a different state and deliberately mistype a year to see whether the fixes worked.
+
+ChatGPT helped me work through errors faster and take the project further than I had in 2024. Once the maps worked, I could spend more time on questions like why the highs and lows looked almost flat together and what would make those changes easier to see.
+
+Like any tool, AI takes practice to use well. For me, a big part of that was knowing which section of code needed attention, explaining what I wanted to change and checking the result for myself. Those were skills I had already started building in my first computer science class.
 
 ## Data and credits
 
