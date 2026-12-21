@@ -64,3 +64,7 @@ The original state file covers complete years through 2023. The contiguous state
 The calculations work offline. The optional publication lookup sends the two years and climate search terms to Crossref. It requires internet access and no account. The report uses the bundled measurements. ChatGPT helped develop the software and is not required to run it.
 
 **Pedro da Rocha Borin** · Original CS I project, 2024 · V2, 2026
+
+https://github.com/user-attachments/assets/a81d8a59-e81d-464d-a219-025dee945e15
+
+
