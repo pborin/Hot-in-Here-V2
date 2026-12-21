@@ -2,6 +2,10 @@
 
 **Click a U.S. state, choose two years, and see how its highs and lows changed. Then explore what happened to the global climate over the same period.**
 
+**[Download the demo video (MP4, 1:29)](https://github.com/pborin/Hot-in-Here-V2/raw/main/media/Hot-in-Here-V2-Demo.mp4)** · [View file on GitHub](media/Hot-in-Here-V2-Demo.mp4)
+
+In this silent walkthrough, I select South Dakota, try an invalid year, and compare 1990 with 2022. I then explore the four maps, zoom in on the high and low charts, and check the worldwide climate report.
+
 [Try it locally](#try-it-locally) · [Python and Jupyter instructions](GUIDE.md) · [Data and methods](SOURCES.md) · [My 2024 project](https://github.com/pborin/USA_Temperature)
 
 ![Preview of the V2 state selector with all 50 state abbreviations and insets for Alaska and Hawaii](data/selector.svg)
